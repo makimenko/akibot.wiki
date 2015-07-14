@@ -1,7 +1,8 @@
-AkiBot demo
+Meet the AkiBot :-)
 [![AkiBot Demo](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/Demo.png)](http://youtu.be/ldJn0d0cMRI)
 
-### History
+
+### Change Log
 
 2015.02.15:
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.02.15/IMG_0104.JPG)
