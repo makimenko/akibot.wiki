@@ -1,6 +1,6 @@
 Welcome to the akibot wiki!
 
-<https://www.youtube.com/watch?v=RFinNxS5KN4>
+[![AkiBot Demo](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/Demo.png)](http://youtu.be/ldJn0d0cMRI)
 
 ![](https://raw.githubusercontent.com/makimenko/akibot/wiki/img/akibot.jpg)
 
