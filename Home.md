@@ -1,4 +1,3 @@
-### Welcome
 AkiBot short demo in English:
 [![AkiBot Demo](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/Demo.png)](http://youtu.be/ldJn0d0cMRI)
 
