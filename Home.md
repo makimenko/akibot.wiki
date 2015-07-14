@@ -1,6 +1,4 @@
-Welcome to the AkiBot wiki!
-
-### Introduction
+### Welcome to the AkiBot GitHub Wiki!
 Short demo in English (state on 2015.07.14):
 [![AkiBot Demo](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/Demo.png)](http://youtu.be/ldJn0d0cMRI)
 
