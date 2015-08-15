@@ -10,6 +10,8 @@ Swing replaced to Web (Tomcat, WebSockets, REST, AJAX, JSON, JS, Bootstrap)
 Self-made PCB Attached to RPi. Unittests/Functional tests and youtube demo.
 ![](https://github.com/makimenko/akibot/blob/doc/Images/2015.06.25/IMG_1402.JPG?raw=true)
 
+![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.06.25/JUnit.png)
+
 ## 2015.06.02:
 First experience with Copper Printed Circuit Board and Soldering
 ![](https://github.com/makimenko/akibot/blob/doc/Images/2015.06.02/IMG_1390.JPG?raw=true)
