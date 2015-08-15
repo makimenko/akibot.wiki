@@ -27,5 +27,8 @@ Most of components delivered from China. Initial prototype.
 ![](https://raw.githubusercontent.com/makimenko/akibot/wiki/img/akibot.jpg)
 
 ## 2015.02.15
-First components delivered from China. The birth of a new photo model ;-) 
+First group of components delivered from China. Initial assembling.
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.02.15/IMG_0104.JPG)
+
+## 2014.09.11-19
+The birth of idea. First order in AliExpress (Raspberry Pi Model B+, Tank Track, SD, Gyroscope, Ultrasonic, Bread Board and wires)
