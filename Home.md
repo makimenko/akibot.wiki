@@ -23,7 +23,7 @@ PCB in Zenit
 ![](https://raw.githubusercontent.com/makimenko/akibot/wiki/img/Capture.png)
 
 ## 2015.03.16
-Most of components delivered from China. Initial prototype.
+Most of components delivered from China. Initial wireless prototype with battery.
 ![](https://raw.githubusercontent.com/makimenko/akibot/wiki/img/akibot.jpg)
 
 ## 2015.02.15
