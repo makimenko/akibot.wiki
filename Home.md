@@ -7,7 +7,14 @@ Swing replaced to Web (Tomcat, WebSockets, REST, AJAX, JSON, JS, Bootstrap)
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.08.15/BootstrapStart.png)
 
 ## 2015.06.25
-Self-made PCB Attached to RPi. Unittests/Functional tests and youtube demo.
+Self-made PCB Attached to RPi. Unittests/Functional tests and youtube demo (
+
+[[eng][https://www.youtube.com/watch?v=ldJn0d0cMRI]]
+[[rus][https://www.youtube.com/watch?v=xAzFgzIQNrg]]
+)
+
+"aaa":https://www.youtube.com/watch?v=xAzFgzIQNrg
+
 ![](https://github.com/makimenko/akibot/blob/doc/Images/2015.06.25/IMG_1402.JPG?raw=true)
 
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.06.25/JUnit.png)
