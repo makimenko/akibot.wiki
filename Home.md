@@ -32,7 +32,7 @@ First group of components delivered from China. Initial assembling.
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.02.15/IMG_0104.JPG)
 
 ## 2014.09.19
-First order in AliExpress (Tank Track, SD, Gyroscope, Ultrasonic, Bread Board and wires)
+Second order in AliExpress (Tank Track, SD, Gyroscope, Ultrasonic, Bread Board and wires)
 
 ## 2014.09.11
 The birth of idea. First order in AliExpress (Raspberry Pi Model B+)
