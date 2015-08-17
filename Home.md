@@ -28,11 +28,14 @@ Most of components delivered from China. Initial wireless prototype with battery
 ![](https://raw.githubusercontent.com/makimenko/akibot/wiki/img/akibot.jpg)
 
 ## 2015.02.15
-First group of components delivered from China. Initial assembling.
+Initial assembling of delivered parts
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.02.15/IMG_0104.JPG)
 
+## 2014.11.11
+First delivery :-)
+
 ## 2014.09.19
-Second order in AliExpress (Tank Track, SD, Gyroscope, Ultrasonic, Bread Board and wires)
+Second order in AliExpress (Tank Track, SD, Gyroscope, Ultrasonic, Bread Board and wires). Delivery time ~2 months.
 
 ## 2014.09.11
-The birth of idea. First order in AliExpress (Raspberry Pi Model B+)
+The birth of idea. First order in AliExpress (Raspberry Pi Model B+). Delivery time ~2 months.
