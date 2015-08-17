@@ -28,7 +28,7 @@ Most of components delivered from China. Initial wireless prototype with battery
 ![](https://raw.githubusercontent.com/makimenko/akibot/wiki/img/akibot.jpg)
 
 ## 2015.02.15
-Initial assembling of delivered parts
+Initial assembling of delivered parts. Proof Of Concept. The decision: to go forward.
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.02.15/IMG_0104.JPG)
 
 ## 2014.11.11
