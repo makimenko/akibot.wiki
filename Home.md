@@ -2,6 +2,10 @@
 [![AkiBot Demo](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/Demo.png)](http://youtu.be/ldJn0d0cMRI)
 
 # Change Log
+## 2015.09.08
+Location Area Grid Visualization on iPad
+![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.09.08/LocationAreaGrid-2.png)
+
 ## 2015.08.15
 Swing replaced to Web (Tomcat, WebSockets, REST, AJAX, JSON, JS, Bootstrap)
 ![](https://raw.githubusercontent.com/makimenko/akibot/doc/Images/2015.08.15/BootstrapStart.png)
